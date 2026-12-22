@@ -35,7 +35,7 @@ export default function Hero({ totalPosts = 0 }) {
         <h1 className="text-5xl sm:text-6xl md:text-7xl font-black leading-[1.1] tracking-tight">
           <span className="text-white">Master AI Tools &amp;</span>
           <span className="block mt-3 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent pb-2">
-            Level Up Your Code
+            Level Up Your Code please
           </span>
         </h1>
 
